@@ -1,0 +1,2 @@
+This file makes Nihongo Master portable: learning data is stored in the UserData folder next to NihongoMaster.exe.
+Delete this file to store data in %LOCALAPPDATA%\NihongoMaster instead.
